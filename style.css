@@ -1,0 +1,457 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+}
+
+
+.parent {
+    background-color: hsl(257, 40%, 49%);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    margin-top: -25%;
+    margin-left: 5%;
+}
+
+.logo img{
+    width: 150px;
+    height: 50px;
+}
+
+.menu {
+    background-color: #ffffff;
+    width: 40vw;
+    height: 57vh;
+    border-radius: 10px;
+    margin-left: 5%;
+    margin-top: 10%;
+    position: relative;
+}
+.head {
+    height: 10%;
+    background-color: #00252e;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* padding: 10px; */
+    align-items: center;
+    border-radius: 10px 10px 0 0;
+    padding: 0 8%;
+}
+
+input {
+    border-radius: 3px;
+    border: none;
+    width: 70%;
+    background-color: #e0e9ee;
+}
+i {
+    color: #e0e9ee;
+    cursor: pointer;
+}
+
+.contant {
+    margin: 40px;
+    
+
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin: 30px 0;
+}
+.paragraph {
+    width: 100%;
+    margin-left: 20px;
+}
+
+.circle1 {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #fdb67e, #fc72b0);
+}
+.circle2 {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #00c5ff, #0087fa);
+}
+.circle3 {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #f452ca, #b651ed);
+}
+
+.para1 {
+    width: 4rem;
+    height: .5rem;
+    background-color: #e1e8ee;
+    margin-bottom: 5px;
+}
+.para2 {
+    width: 70%;
+    height: .25rem;
+    background-color: #e1e8ee;
+    margin-bottom: 5px;
+}
+.para3 {
+    width: 65%;
+    height: .25rem;
+    background-color: #e1e8ee;
+    margin-bottom: 5px;
+}
+.para4 {
+    width: 60%;
+    height: .25rem;
+    background-color: #e1e8ee;
+}
+
+.min-menu {
+    width: 40%;
+    height: 85%;
+    background-color: #ffffff;
+    position: absolute;
+    left: 75%;
+    top: 30%;
+    border-radius: 10px;
+}
+
+.min-head {
+    height: 10%;
+    background-color: #00252e;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    border-radius: 10px 10px 0 0;
+    padding: 0 8%;
+}
+
+.min-circle1 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #fdb67e, #fc72b0);
+}
+.min-circle2 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #00c5ff, #0087fa);
+}
+
+.min-circle3 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #f452ca, #b651ed);
+} 
+.min-circle4 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #fdb67e, #fc72b0);
+}
+.min-circle5 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #00c5ff, #0087fa);
+}
+
+.min-circle6 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #f452ca, #b651ed);
+} 
+.min-circle7 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #fdb67e, #fc72b0);
+}
+.min-circle8 {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, #00c5ff, #0087fa);
+}
+
+.min-contant {
+    margin: 5%;
+    position: relative;
+    top: 5%;
+    left: 10%;
+    
+}
+
+.min-user {
+    display: flex;
+    align-items: center;
+    margin-top: 7%;
+}
+
+.min-paragraph {
+    width: 100%;
+    margin-left: 10%;
+    
+}
+
+.min-para1 {
+    width: 2.5rem;
+    height: .25rem;
+    background-color: #e1e8ee;
+    margin-bottom: 3px;
+}
+
+.min-para2 {
+    width: 70%;
+    height: .1rem;
+    background-color: #e1e8ee;
+    margin-bottom: 1px;
+}
+.min-para3 {
+    width: 65%;
+    height: .1rem;
+    background-color: #e1e8ee;
+    margin-bottom: 1px;
+}
+.min-para4 {
+    width: 60%;
+    height: .1rem;
+    background-color: #e1e8ee;
+    margin-bottom: 2px;
+}
+
+.min-input {
+    width: 45%;
+    height: 2vh;
+}
+
+.min-icon {
+    font-size: 13px;
+    
+}
+
+.sec {
+    width: 50%;
+    position: relative;
+    left: 10%;
+}
+
+h1 {
+    width: 50%;
+    line-height: 3rem;
+    margin-bottom: 2rem;
+}
+
+p {
+    width: 70%;
+    text-align: center;
+    position: relative;
+    right: 10px;
+}
+
+button {
+    background-color: white;
+    color: hsl(257, 40%, 49%);
+    width: 30%;
+    height: 7vh;
+    border: none;
+    border-radius: 50px;
+    margin-top: 25px;
+    transition: .5s;
+    cursor: pointer;
+}
+button:hover {
+    background-color: hsl(300, 69%, 71%);
+    color: white;
+}
+.icons {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 0 10% 3% ;
+}
+.icons i {
+    margin: 0 5px;
+    transition: .5s;
+}
+
+.icons i:hover {
+    color: hsl(300, 69%, 71%);
+}
+@media (max-width: 414px) {
+    .parent {
+        flex-direction: column;
+    }
+    .menu {
+        width: 50vw;
+        height: 40vh;
+        margin-left: -3rem;
+    }
+    .menu .contant .user {
+        margin-top: -1rem;
+    }
+    .min-menu {
+        width: 30vw;
+    }
+    .sec {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    h1 {
+        font-size: 1rem;
+        width: 80%;
+        line-height: 1.5rem;
+        margin-top: 3rem;
+    }
+    p {
+        width: 100%;
+        font-size: .8rem;
+    }
+    button {
+        width: 12rem;
+        height: 2rem;
+    }
+    .icons {
+        position: relative;
+        top: 1.5rem;
+    }
+}
+
+@media (min-width: 376) (max-width: 768px) {
+.parent {
+        flex-direction: column;
+    }
+.logo img {
+        margin-top: -5rem;
+    }
+.menu {
+        width: 65vw;
+        height: 30vh;
+        margin-left: -1rem;
+    }
+.user {
+        margin-top: -.5rem;
+    }
+.min-menu {
+        width: 30vw;
+        height: 25vh;
+    }
+.min-user {
+        margin-top: .4rem;
+}
+.sec {
+        position: relative;
+        top: 5%;
+        font-size: 15px;
+        width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 2rem;
+        margin-left: -3rem;
+        margin-right: 2rem;
+   }
+h1 {
+        line-height: 3.5rem;
+        width: 80%;
+   }
+p {
+        line-height: 1.5rem;
+        font-size: 1.31rem;
+        width: 80%;
+   }
+.sec button {
+        width: 15rem;
+        height: 3rem;
+   }
+.icons {
+    position: relative;
+    top: 6rem;
+   }
+.icons i {
+    margin-left: 2rem;
+}
+}
+@media (min-width: 769px) and (max-width: 900px) {
+.parent {
+        flex-direction: column;
+    }
+.menu {
+        width: 65vw;
+        height: 30vh;
+        margin-left: -1rem;
+    }
+.user {
+        margin-top: -.5rem;
+    }
+.min-menu {
+        width: 30vw;
+        height: 25vh;
+    }
+.min-user {
+        margin-top: .4rem;
+}
+.sec {
+        position: relative;
+        top: 5%;
+        font-size: 15px;
+        width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 2rem;
+        margin-left: -3rem;
+        margin-right: 2rem;
+   }
+h1 {
+        line-height: 3.5rem;
+        width: 80%;
+   }
+p {
+        line-height: 1.5rem;
+        font-size: 1.31rem;
+        width: 80%;
+   }
+.sec button {
+        width: 15rem;
+        height: 3rem;
+   }
+.icons {
+    position: relative;
+    top: 6rem;
+   }
+.icons i {
+    margin-left: 2rem;
+}
+}
+
